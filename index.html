@@ -18,18 +18,18 @@
   </head>
 
   <body>
-    <h3>鉛直3自由度運動</h3>
+    <h3>剛体６自由度運動</h3>
 
-    <h3>§鉛直３自由度系の運動方程式の導出</h3>
+    <h3>§６自由度系の運動方程式の導出</h3>
 
     <img src="DispVert3DOF.jpg" width=400px>
 
     \begin{align}
       \left.
         \begin{array}{@{\,}rl}
-          x_G&=x+\theta_Y(z+z_{G0})-\theta_Z(y+y_{G0})\\
-          y_G&=y+\theta_Z(x+x_{G0})-\theta_X(z+z_{G0})\\
-          z_G&=z+\theta_X(y+y_{G0})-\theta_Y(x+x_{G0})
+          x_G&=x+\theta_Yz-\theta_Zy\\
+          y_G&=y+\theta_Zx-\theta_Xy\\
+          z_G&=z+\theta_Xy-\theta_Yx
         \end{array}
       \right\}\label{eq:COG}
     \end{align}
